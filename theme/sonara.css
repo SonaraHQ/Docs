@@ -1,0 +1,106 @@
+/* The font and the colors of the other SonaraHQ sites, on top of mdBook's own styles */
+:root {
+	--mono-font: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;
+	--content-max-width: 780px;
+}
+
+html {
+	font-family: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.navy {
+	--bg: #141416;
+	--fg: #d3d3d9;
+
+	--sidebar-bg: #0f0f11;
+	--sidebar-fg: #b4b4bd;
+	--sidebar-non-existant: #8a8a94;
+	--sidebar-active: #c9a7ff;
+	--sidebar-spacer: #2d2d32;
+	--sidebar-header-border-color: #c9a7ff;
+
+	--icons: #8a8a94;
+	--icons-hover: #ededf0;
+	--links: #c9a7ff;
+	--inline-code-color: #ededf0;
+
+	--theme-popup-bg: #18181b;
+	--theme-popup-border: #2d2d32;
+	--theme-hover: #232327;
+
+	--quote-bg: #18181b;
+	--quote-border: #2d2d32;
+
+	--table-border-color: #2d2d32;
+	--table-header-bg: #232327;
+	--table-alternate-bg: #18181b;
+
+	--searchbar-border-color: #3a3a40;
+	--searchbar-bg: #18181b;
+	--searchbar-fg: #ededf0;
+	--searchbar-shadow-color: transparent;
+	--searchresults-header-fg: #a5a5ae;
+	--searchresults-border-color: #2d2d32;
+	--searchresults-li-bg: #18181b;
+	--search-mark-bg: #c9a7ff;
+}
+
+.light {
+	--links: #6635ea;
+	--sidebar-active: #6635ea;
+	--sidebar-header-border-color: #6635ea;
+}
+
+/* Only these two follow the colors above */
+#mdbook-theme-rust,
+#mdbook-theme-coal,
+#mdbook-theme-ayu {
+	display: none;
+}
+
+.navy :is(h1, h2, h3, h4, strong, .content .header:link, .content .header:visited) {
+	color: #ededf0;
+}
+
+:is(h1, h2, h3, h4) {
+	font-weight: 600;
+	font-stretch: 112%;
+}
+
+.menu-title {
+	font-weight: 600;
+	font-stretch: 116%;
+}
+
+.chapter li.part-title {
+	font-weight: 600;
+}
+
+.navy :is(pre > code, pre > .hljs) {
+	background: #18181b;
+}
+
+:is(pre > code, pre > .hljs) {
+	border-radius: 0.5rem;
+}
+
+th,
+td {
+	text-align: left;
+}
+
+/* A long table scrolls instead of pushing the page */
+.table-wrapper {
+	overflow-x: auto;
+}
+
+.content main > table,
+.table-wrapper table {
+	margin-inline: 0;
+}
+
+.content img.logo {
+	display: block;
+	width: 11rem;
+	margin: 0 0 1rem -1.5rem;
+}

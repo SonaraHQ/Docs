@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="165 57 900 900" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">SonaraHQ</title>
+  <defs>
+    <linearGradient id="topRibbon" x1=".7" y1="0" x2=".28" y2="1">
+      <stop offset="0" stop-color="#f8c3ff"/>
+      <stop offset=".25" stop-color="#be86fa"/>
+      <stop offset=".49" stop-color="#884bf2"/>
+      <stop offset=".75" stop-color="#6635ea"/>
+      <stop offset="1" stop-color="#592ddf"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx=".1" cy=".8" r=".92">
+      <stop stop-color="#9d63ff" stop-opacity=".12"/>
+      <stop offset=".6" stop-color="#c59aff" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#cea1ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFold" x1=".5" y1="0" x2=".59" y2="1">
+      <stop stop-color="#ca91fb"/>
+      <stop offset=".30" stop-color="#9c5df6"/>
+      <stop offset=".56" stop-color="#582adb"/>
+      <stop offset=".84" stop-color="#4a24d2"/>
+      <stop offset="1" stop-color="#421bc3"/>
+    </linearGradient>
+    <linearGradient id="topFace" x1=".29" y1="0" x2=".89" y2="1">
+      <stop stop-color="#ffd1ff"/>
+      <stop offset=".22" stop-color="#f0b2fb"/>
+      <stop offset=".49" stop-color="#b977fa"/>
+      <stop offset=".76" stop-color="#a152fa"/>
+      <stop offset="1" stop-color="#8230f6"/>
+    </linearGradient>
+    <linearGradient id="topRim" x1=".7" y1="0" x2=".55" y2="1">
+      <stop stop-color="#fff0ff" stop-opacity=".75"/>
+      <stop offset=".45" stop-color="#dfa1ff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#9364fe" stop-opacity=".52"/>
+    </linearGradient>
+    <linearGradient id="bottomRibbon" x1=".02" y1=".04" x2=".74" y2=".90">
+      <stop stop-color="#f6baff"/>
+      <stop offset=".18" stop-color="#c47bff"/>
+      <stop offset=".36" stop-color="#9e5bf9"/>
+      <stop offset=".55" stop-color="#601cdd"/>
+      <stop offset=".73" stop-color="#4314c9"/>
+      <stop offset=".89" stop-color="#2c0c9b"/>
+      <stop offset="1" stop-color="#2e0c9e"/>
+    </linearGradient>
+    <radialGradient id="lowerShadow" cx=".71" cy=".72" r=".65">
+      <stop stop-color="#230878" stop-opacity=".53"/>
+      <stop offset=".45" stop-color="#320a98" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#430fbe" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bottomFace" x1=".25" y1="0" x2=".83" y2="1">
+      <stop stop-color="#ffe2ff"/>
+      <stop offset=".22" stop-color="#ecb2ff"/>
+      <stop offset=".48" stop-color="#c480fc"/>
+      <stop offset=".73" stop-color="#9e41fa"/>
+      <stop offset="1" stop-color="#7220f0"/>
+    </linearGradient>
+    <linearGradient id="bottomSheen" x1=".18" y1="0" x2=".86" y2="1">
+      <stop stop-color="#fff0ff"/>
+      <stop offset=".25" stop-color="#f5c2ff"/>
+      <stop offset=".52" stop-color="#e6a3ff"/>
+      <stop offset=".77" stop-color="#c167fc"/>
+      <stop offset="1" stop-color="#9f42f5"/>
+    </linearGradient>
+    <linearGradient id="lowerDepth" gradientUnits="userSpaceOnUse" x1="0" y1="630" x2="0" y2="850">
+      <stop stop-color="#160838" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#180b54" stop-opacity=".85"/>
+      <stop offset=".43" stop-color="#200f6f"/>
+      <stop offset=".6" stop-color="#29128c"/>
+      <stop offset=".78" stop-color="#3513af"/>
+      <stop offset="1" stop-color="#471bd8"/>
+    </linearGradient>
+    <linearGradient id="tailBase" x1=".14" y1="0" x2=".7" y2="1">
+      <stop stop-color="#8551fc"/>
+      <stop offset=".30" stop-color="#5429d1"/>
+      <stop offset=".55" stop-color="#6e38e6"/>
+      <stop offset=".79" stop-color="#9a5ef7"/>
+      <stop offset="1" stop-color="#d190fb"/>
+    </linearGradient>
+    <linearGradient id="tailLight" x1=".21" y1="0" x2=".57" y2="1">
+      <stop stop-color="#8750ff"/>
+      <stop offset=".37" stop-color="#8e52f4"/>
+      <stop offset=".65" stop-color="#a163f9"/>
+      <stop offset=".86" stop-color="#d190fb"/>
+      <stop offset="1" stop-color="#efb6ff"/>
+    </linearGradient>
+    <linearGradient id="audioBar" x1=".18" y1="0" x2=".82" y2="1">
+      <stop stop-color="#8868cc"/>
+      <stop offset=".14" stop-color="#7654bc"/>
+      <stop offset=".52" stop-color="#584199"/>
+      <stop offset="1" stop-color="#3e2d77"/>
+    </linearGradient>
+    <linearGradient id="barEdge" x1=".18" y1="0" x2=".8" y2="1">
+      <stop stop-color="#c9aaff" stop-opacity=".43"/>
+      <stop offset=".45" stop-color="#a38de5" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#9872dc" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="ringTL" gradientUnits="userSpaceOnUse" x1="329" y1="382" x2="457" y2="240">
+      <stop stop-color="#43307e"/>
+      <stop offset=".43" stop-color="#7651d3"/>
+      <stop offset=".78" stop-color="#4a2d9e"/>
+      <stop offset="1" stop-color="#2f196a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ringTR" gradientUnits="userSpaceOnUse" x1="770" y1="238" x2="901" y2="382">
+      <stop stop-color="#2f196a" stop-opacity="0"/>
+      <stop offset=".22" stop-color="#4a2d9e"/>
+      <stop offset=".57" stop-color="#7651d3"/>
+      <stop offset="1" stop-color="#43307e"/>
+    </linearGradient>
+    <linearGradient id="ringBL" gradientUnits="userSpaceOnUse" x1="327" y1="636" x2="468" y2="787">
+      <stop stop-color="#44327f"/>
+      <stop offset=".37" stop-color="#7350cf"/>
+      <stop offset=".74" stop-color="#4a2d9e"/>
+      <stop offset="1" stop-color="#2f196a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ringBR" gradientUnits="userSpaceOnUse" x1="769" y1="785" x2="905" y2="636">
+      <stop stop-color="#2f196a" stop-opacity="0"/>
+      <stop offset=".26" stop-color="#4a2d9e"/>
+      <stop offset=".63" stop-color="#7350cf"/>
+      <stop offset="1" stop-color="#44327f"/>
+    </linearGradient>
+    <path id="topShape" d="M710 155C676 213 688 251 718 283C751 318 787 343 813 383C838 422 842 465 819 502C805 461 755 429 682 418C622 409 572 417 530 407C482 396 447 374 449 326C448 274 507 228 710 155Z"/>
+    <path id="lowerShape" d="M450 333C420 372 397 410 402 454C405 511 449 549 516 571C588 595 658 606 696 651C735 697 714 749 675 787C635 825 570 846 514 859C659 824 762 781 816 711C863 653 857 589 801 542C744 500 663 487 590 472C521 458 472 444 452 405C440 382 442 354 450 333Z"/>
+    <clipPath id="topClip"><use href="#topShape"/></clipPath>
+    <clipPath id="lowerClip"><use href="#lowerShape"/></clipPath>
+  </defs>
+
+  <!-- Original segmented circular accent. -->
+  <g fill="none" stroke-width="10" stroke-linecap="round">
+    <path d="M329 382C354 320 401 271 457 240" stroke="url(#ringTL)"/>
+    <path d="M770 238C827 271 875 320 901 382" stroke="url(#ringTR)"/>
+    <path d="M327 636C356 702 407 752 468 787" stroke="url(#ringBL)"/>
+    <path d="M769 785C829 752 878 702 905 636" stroke="url(#ringBR)"/>
+  </g>
+
+  <!-- Matching audio-wave marks on both sides. -->
+  <g fill="url(#audioBar)" stroke="url(#barEdge)" stroke-width="1.3">
+    <rect x="260" y="471" width="22" height="79" rx="11"/>
+    <rect x="302" y="412" width="24" height="194" rx="12"/>
+    <rect x="345" y="471" width="22" height="79" rx="11"/>
+    <rect x="863" y="471" width="22" height="79" rx="11"/>
+    <rect x="905" y="412" width="24" height="194" rx="12"/>
+    <rect x="948" y="471" width="22" height="79" rx="11"/>
+  </g>
+
+  <!-- Sonara's original purple S ribbon, reconstructed as editable paths. -->
+  <use href="#topShape" fill="url(#topRibbon)" stroke="url(#topRim)" stroke-width="1.4" stroke-linejoin="round"/>
+  <use href="#topShape" fill="url(#topGlow)"/>
+  <g clip-path="url(#topClip)">
+    <path fill="url(#topFold)" d="M710 155C642 181 566 232 549 280C535 319 555 345 589 365C635 391 696 404 742 430C781 452 809 476 819 502C840 468 823 419 783 383C745 351 678 337 636 303C581 260 599 207 710 155Z"/>
+    <path fill="url(#topFace)" d="M710 155C676 213 688 251 718 283C751 318 787 343 813 383C838 422 842 465 819 502C825 462 805 430 772 404C730 371 670 353 633 321C601 293 589 265 601 236C619 199 660 172 710 155Z"/>
+    <path d="M710 155C676 213 688 251 718 283C751 318 787 343 813 383C838 422 842 465 819 502" fill="none" stroke="url(#topRim)" stroke-width="1.5"/>
+  </g>
+  <path fill="url(#lowerDepth)" d="M402 610C463 638 526 633 587 647C650 662 693 684 711 715C711 749 689 784 652 810C615 835 556 850 514 859C549 809 552 776 525 741C494 701 438 672 402 610Z"/>
+  <use href="#lowerShape" fill="url(#bottomRibbon)"/>
+  <use href="#lowerShape" fill="url(#lowerShadow)"/>
+  <g clip-path="url(#lowerClip)">
+    <path fill="url(#bottomFace)" d="M450 333C442 354 440 382 452 405C472 444 521 458 590 472C663 487 744 500 801 542C857 589 863 653 816 711C762 781 659 824 514 859C622 820 694 785 733 720C767 668 755 624 719 587C681 549 628 528 564 508C497 486 458 462 444 420C433 390 439 358 450 333Z"/>
+    <path fill="url(#bottomSheen)" d="M450 333C442 354 440 382 452 405C472 444 521 458 590 472C663 487 744 500 801 542C857 589 863 653 816 711C795 737 770 757 745 775C793 733 816 691 818 650C820 607 798 575 754 550C689 512 610 491 552 477C496 461 455 435 446 403C439 379 442 350 450 333Z"/>
+    <path d="M450 333C442 354 440 382 452 405C472 444 521 458 590 472C663 487 744 500 801 542C857 589 863 653 816 711" fill="none" stroke="url(#topRim)" stroke-width="1.8"/>
+  </g>
+  <path fill="url(#tailBase)" stroke="url(#topRim)" stroke-width="1.2" stroke-linejoin="round" d="M402 610C462 640 532 640 586 664C645 689 672 725 645 771C619 815 569 844 514 859C549 809 552 776 525 741C494 701 438 672 402 610Z"/>
+  <path fill="url(#tailLight)" d="M402 610C448 651 501 666 549 690C602 716 626 751 606 791C589 824 549 847 514 859C549 809 552 776 525 741C494 701 438 672 402 610Z"/>
+</svg>

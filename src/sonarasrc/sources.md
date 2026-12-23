@@ -1,0 +1,43 @@
+# Sources
+
+Turn a source on with `plugins.sonara.sources.<name>: true`. Its own settings go under `plugins.sonara.<name>`.
+
+- **Direct**: SonaraSrc streams the audio of that service.
+- **Mirror**: SonaraSrc only reads the track's details there. The audio comes from your [providers](mirroring.md).
+
+## Without an account
+
+| Source | Name | Search | Audio | Notes |
+|---|---|---|---|---|
+| SoundCloud | `soundcloud` | `scsearch:` | direct, mirror for previews | Lavalink has a SoundCloud source too. Enable only one of them. |
+| Apple Music | `applemusic` | `amsearch:` | mirror | `mediaAPIToken` is optional. |
+| Audiomack | `audiomack` | `admsearch:` | direct | |
+| JioSaavn | `jiosaavn` | `jssearch:` | direct | |
+| Gaana | `gaana` | `gnsearch:` | direct | Uses a third-party server by default. `apiUrl` changes it. |
+| Pandora | `pandora` | `pdsearch:` | mirror | Uses a third-party token server by default. `remoteTokenUrl`, `csrfToken` or `authToken` change that. |
+| Tidal | `tidal` | `tdsearch:` | mirror, or direct with your own hifi-api server (`hifiApis`) | Links load without a token. Tidal refuses searches with the built-in one: set `token`. |
+| Flowery TTS | `flowerytts` | | direct | Text to speech. |
+
+## With an account or a server
+
+| Source | Name | Search | Audio | Needs |
+|---|---|---|---|---|
+| Spotify | `spotify` | `spsearch:` | mirror | `clientId`, `clientSecret` and [Sonara-API](spotify.md) |
+| Deezer | `deezer` | `dzsearch:`, `dzisrc:` | direct | `arl`, `masterDecryptionKey` |
+| Yandex Music | `yandexmusic` | `ymsearch:` | direct | `accessToken` |
+| VK Music | `vkmusic` | `vksearch:` | direct | `userToken` |
+| Qobuz | `qobuz` | `qbsearch:` | mirror | `userOauthToken` |
+| Amazon Music | `amazonmusic` | `amzsearch:` | mirror | `apiUrl`, a compatible Amazon Music API server |
+| yt-dlp | `ytdlp` | `ytsearch:` | direct | `yt-dlp` installed on the server |
+| YouTube | `youtube` | `ytmsearch:` | none | Search and lyrics only. To play, add the [youtube-source plugin](https://github.com/lavalink-devs/youtube-source#plugin). |
+
+> [!WARNING]
+> Tokens, cookies and `arl` values open your account. Keep `application.yml` out of public repositories.
+
+## SonaMeta
+
+A [SonaMeta](../sonameta.md) server can answer for Spotify, Deezer and Apple Music before the sources above. It does not replace them: they play the tracks it finds.
+
+## Change settings while the server runs
+
+`PATCH /v4/sonara/config` updates the settings in its body, and ignores the ones that are null. Not every setting can change this way.
