@@ -2,7 +2,7 @@
 
 # SonaraHQ docs
 
-SonaraHQ makes open-source audio software for Discord music bots, compatible with Lavalink clients and plugins.
+[SonaraHQ](https://sonarahq.dev) makes open-source audio software for Discord music bots, compatible with Lavalink clients and plugins.
 
 **New here?** [Get started](get-started.md) takes you from nothing to a server that loads tracks. **Already on Lavalink?** [Move from Lavalink](from-lavalink.md) lists what changes.
 
