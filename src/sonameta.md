@@ -2,7 +2,7 @@
 
 SonaMeta is a hosted API. It takes a Spotify, Deezer or Apple Music link, and returns one track with its links on all three. Tracks are matched by ISRC, the code of a recording.
 
-Its [status page](https://api.hambot.fr/sonameta/) shows whether each source works.
+Its [status page](https://meta.sonarahq.dev/) shows whether each source works.
 
 ## On your server
 
@@ -16,7 +16,7 @@ plugins:
       deezer: true
       applemusic: true
     sonameta:
-      url: "https://api.hambot.fr/sonameta"
+      url: "https://meta.sonarahq.dev"
       key: ""
       sources: [ "spotify", "deezer", "applemusic" ]
 ```
@@ -29,7 +29,7 @@ plugins:
 ## From anywhere
 
 ```bash
-curl "https://api.hambot.fr/sonameta/v1/resolve?url=https://www.deezer.com/track/3135556"
+curl "https://meta.sonarahq.dev/v1/resolve?url=https://www.deezer.com/track/3135556"
 ```
 
 Every route is a `GET`. `{source}` is `spotify`, `deezer` or `applemusic`.
