@@ -40,4 +40,12 @@ A [SonaMeta](../sonameta.md) server can answer for Spotify, Deezer and Apple Mus
 
 ## Change settings while the server runs
 
-`PATCH /v4/sonara/config` updates the settings in its body, and ignores the ones that are null. Not every setting can change this way.
+`PATCH /v4/sonara/config` changes the settings in its body, under the names of `application.yml`, and the music keeps playing. It lasts until the server restarts, so change `application.yml` too.
+
+Three cases are different:
+
+- Turning on a source that was off when the server started needs a restart. The answer is `400`.
+- Adding SonaMeta to a server that started without its `url` needs a restart. The setting is ignored, with a warning in the log.
+- Changing a `proxy` can interrupt what its source is playing.
+
+The [README of SonaraSrc](https://github.com/SonaraHQ/SonaraSrc#changing-the-config-at-runtime) has an example and the details.
