@@ -20,6 +20,16 @@ Open your pull request against `main`. The site is updated a minute or two after
 - Leave version numbers in the examples alone. `tools/versions.sh` writes the latest releases into the site every day.
 - Never paste a real token, cookie or key in an example.
 
+## Host it yourself
+
+GitHub Pages serves the site. The same pages are also an image, `ghcr.io/sonarahq/docs:latest`, for `amd64` and `arm64`. Copy [`compose.yaml`](compose.yaml), then start it, and run the same line to update:
+
+```bash
+docker compose pull && docker compose up -d
+```
+
+It listens on `127.0.0.1:8081`, for a reverse proxy.
+
 ## License
 
 [Apache License 2.0](LICENSE). The SonaLyrics API pages are based on the [LavaLyrics](https://github.com/topi314/LavaLyrics) README by topi314 and contributors, under the same license. The font is Archivo, under the [SIL Open Font License](theme/fonts/ARCHIVO-LICENSE.txt).
