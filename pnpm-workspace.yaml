@@ -1,3 +1,7 @@
-# Starlight 0.43 brings @astrojs/markdown-satteri 0.4, which mdx 8.2 refuses. Remove this once Starlight asks for 0.5
+# Starlight and svgo still ask for older versions of these. Remove a line once they ask for this version or a newer one
 overrides:
-  "@astrojs/mdx": ~8.1.6
+  "@astrojs/markdown-satteri": ^0.5.1
+  "@astrojs/mdx": ^8.2.1
+  css-select: ^7.0.0
+  css-what: ^8.1.0
+  domutils: ^4.1.2
