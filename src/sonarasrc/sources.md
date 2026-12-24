@@ -40,12 +40,26 @@ A [SonaMeta](../sonameta.md) server can answer for Spotify, Deezer and Apple Mus
 
 ## Change settings while the server runs
 
-`PATCH /v4/sonara/config` changes the settings in its body, under the names of `application.yml`, and the music keeps playing. It lasts until the server restarts, so change `application.yml` too.
+`/v4/sonara/config` reads and changes the settings while the music keeps playing. It is closed until you give it a password in `application.yml`:
+
+```yaml
+plugins:
+  sonara:
+    configPassword: "another password than the one of the node"
+```
+
+Send it in the `Sonara-Config-Password` header, next to the password of the node. Do not set one on a node you share with people you do not trust: whoever has it can replace your keys and send searches to another server.
+
+- `GET` answers the settings. For the keys, tokens and passwords, it only says whether they are filled.
+- `PATCH` changes the settings in its body, under the names of `application.yml`. They last until the server restarts, so change `application.yml` too.
+- `DELETE` goes back to `application.yml` without a restart.
+
+[SonaPanel](https://github.com/SonaraHQ/SonaPanel) does the same from a window, on one node or several. It is an optional, open-source app for Windows and Linux.
 
 Three cases are different:
 
 - Turning on a source that was off when the server started needs a restart. The answer is `400`.
-- Adding SonaMeta to a server that started without its `url` needs a restart. The setting is ignored, with a warning in the log.
+- Changing the address of SonaMeta, of Sonara-API or of a `proxy` forgets its key or login, unless the same request gives it again.
 - Changing a `proxy` can interrupt what its source is playing.
 
 The [README of SonaraSrc](https://github.com/SonaraHQ/SonaraSrc#changing-the-config-at-runtime) has an example and the details.
