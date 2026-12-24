@@ -11,6 +11,7 @@ For a small fix, open the page on the site and click "Edit page" at the bottom. 
 For more, every page is a Markdown file in [`src/content/docs/`](src/content/docs), and the menu is in [`astro.config.mjs`](astro.config.mjs). The colors and the layout are in [`src/styles/`](src/styles). The site runs on [Starlight](https://starlight.astro.build). To see your changes, install Node.js 24 or newer and run:
 
 ```bash
+npm install --global corepack
 corepack enable
 pnpm install
 pnpm dev
