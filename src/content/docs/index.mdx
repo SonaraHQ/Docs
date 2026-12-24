@@ -1,0 +1,33 @@
+---
+title: Introduction
+tableOfContents: false
+hero:
+  title: SonaraHQ docs
+  tagline: Set up open-source audio for your Discord music bot, with the Lavalink client it already uses.
+  image:
+    file: ../../assets/images/logo.svg
+  actions:
+    - text: Get started
+      link: /get-started
+    - text: Move from Lavalink
+      link: /from-lavalink
+      variant: secondary
+---
+
+import SoundPath from "../../components/SoundPath.astro";
+
+<SoundPath />
+
+| Project | What it does |
+|---|---|
+| [SonaLink](/sonalink) | The server. Your bot tells it what to play, and it sends the audio to Discord. Fork of Lavalink. |
+| [SonaraSrc](/sonarasrc/install) | Plugin that finds tracks on Spotify, Apple Music, Deezer, Tidal, SoundCloud and 11 more services. |
+| [SonaLyrics](/sonalyrics/install) | Plugin that serves lyrics, whole or live line by line. Fork of LavaLyrics. |
+| [SonaPlayer](/sonaplayer) | The player library inside SonaLink. Fork of Lavaplayer. |
+| [Sonara-API](/sonara-api/install) | Spotify resolver you host yourself, for playlists, recommendations and lyrics. |
+| [SonaPanel](/sonapanel) | App for Windows and Linux that changes the settings of SonaraSrc while the music plays. |
+| [SonaMeta](/sonameta) | Hosted API that matches a track across Spotify, Deezer and Apple Music. |
+
+Each project also works alone. SonaLink runs any Lavalink plugin, and SonaraSrc and SonaLyrics load into a stock Lavalink.
+
+Something wrong or missing? "Edit page", at the bottom of each page, opens it on GitHub.

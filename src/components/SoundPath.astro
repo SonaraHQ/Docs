@@ -1,0 +1,95 @@
+<div class="path not-content">
+	<div>
+		<p class="stop">Your bot</p>
+		<p>Sends the link or the search, with any Lavalink client.</p>
+	</div>
+	<div>
+		<p class="stop"><a href="/sonalink">SonaLink</a></p>
+		<p>Runs the plugins and the player.</p>
+		<ul>
+			<li><a href="/sonarasrc/install">SonaraSrc</a> finds the track</li>
+			<li><a href="/sonaplayer">SonaPlayer</a> decodes the audio</li>
+			<li><a href="/sonalyrics/install">SonaLyrics</a> serves the lyrics</li>
+		</ul>
+	</div>
+	<div>
+		<p class="stop">Voice channel</p>
+		<p>Gets the audio from SonaLink, not from your bot.</p>
+	</div>
+</div>
+
+<style>
+	.path {
+		--gap: 1.5rem;
+		--signal: 3.6875rem;
+
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);
+		column-gap: calc(var(--signal) + 2 * var(--gap));
+		margin-bottom: 4rem;
+		padding-block: 2.5rem;
+		border-block: 1px solid var(--line);
+		font-size: 0.9375rem;
+		line-height: 1.6;
+	}
+
+	.path > div {
+		position: relative;
+	}
+
+	/* The bars of the logo stand for the sound between two stops */
+	.path > div + div::before {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: calc(-1 * (var(--signal) + var(--gap)));
+		width: var(--signal);
+		height: 2rem;
+		background: var(--sl-color-text-accent);
+		mask: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59 32"><path d="M1.5 13.5v5M8.5 9.5v13M15.5 3.5v25M22.5 10.5v11M29.5 6.5v19M36.5 1.5v29M43.5 8.5v15M50.5 5.5v21M57.5 12.5v7" stroke="black" stroke-width="3" stroke-linecap="round"/></svg>') center / contain no-repeat;
+	}
+
+	.stop {
+		margin-bottom: 0.25rem;
+		color: var(--sl-color-white);
+		font-size: 1.125rem;
+		font-weight: 600;
+		font-stretch: 112%;
+		line-height: 2rem;
+	}
+
+	ul {
+		margin-top: 1rem;
+		padding: 0;
+		list-style: none;
+	}
+
+	li {
+		padding-block: 0.5rem;
+		border-top: 1px solid var(--line);
+	}
+
+	a {
+		color: var(--sl-color-text-accent);
+		text-decoration: none;
+	}
+
+	a:hover {
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+	}
+
+	@media (width < 50rem) {
+		.path {
+			grid-template-columns: minmax(0, 1fr);
+			row-gap: var(--gap);
+			margin-bottom: 3rem;
+		}
+
+		.path > div + div::before {
+			position: static;
+			display: block;
+			margin-bottom: var(--gap);
+		}
+	}
+</style>

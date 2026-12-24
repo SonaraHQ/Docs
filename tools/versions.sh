@@ -19,7 +19,7 @@ find src -name '*.md' -print0 | xargs -0 sed -i -E \
 	-e "s/(com\.github\.SonaraHQ\.SonaLyrics:[a-z-]+:)[0-9.]+/\1$lyrics/" \
 	-e "s/(com\.github\.SonaraHQ\.SonaPlayer:[a-z-]+:)[0-9.]+/\1$player/"
 
-sed -i -E "s/(val version = \")[0-9.]+/\1$player/" src/sonaplayer.md
-sed -i -E "s/(val version = \")[0-9.]+/\1$lyrics/" src/sonalyrics/install.md
+sed -i -E "s/(val version = \")[0-9.]+/\1$player/" src/content/docs/sonaplayer.md
+sed -i -E "s/(val version = \")[0-9.]+/\1$lyrics/" src/content/docs/sonalyrics/install.md
 
 echo "SonaraSrc $src, SonaLyrics $lyrics, SonaPlayer $player"

@@ -1,7 +1,0 @@
-@font-face {
-	font-family: "Archivo";
-	src: url('{{ resource "fonts/archivo.woff2" }}') format("woff2");
-	font-weight: 400 650;
-	font-stretch: 100% 125%;
-	font-display: swap;
-}

@@ -1,0 +1,86 @@
+/* The font and the colors of the other SonaraHQ sites. Starlight keeps its styles in layers, so these ones win */
+@font-face {
+	font-family: "Archivo";
+	src: url("../assets/fonts/archivo.woff2") format("woff2");
+	font-weight: 400 650;
+	font-stretch: 100% 125%;
+	font-display: swap;
+}
+
+:root {
+	--sl-color-white: #ededf0;
+	--sl-color-gray-1: #ededf0;
+	--sl-color-gray-2: #c6c6cd;
+	--sl-color-gray-3: #8a8a94;
+	--sl-color-gray-4: #55555e;
+	--sl-color-gray-5: #2d2d32;
+	--sl-color-gray-6: #18181b;
+	--sl-color-black: #141416;
+	--sl-color-accent-low: #2b2140;
+	--sl-color-accent: #a87bf5;
+	--sl-color-accent-high: #c9a7ff;
+	--sl-color-bg-nav: #141416;
+	--sl-color-bg-sidebar: #0f0f11;
+	--sl-color-bg-inline-code: #232327;
+	--sl-color-hairline-light: var(--line);
+	--sl-color-hairline: var(--line);
+	--sl-color-hairline-shade: var(--line);
+
+	--line: rgb(237 237 240 / 9%);
+	--raised: #232327;
+	--button: #ededf0;
+	--button-hover: #ffffff;
+	--important: #c9a7ff;
+	--caution: #e3b567;
+
+	--sl-font: "Archivo";
+	--sl-font-mono: ui-monospace, "Cascadia Mono", Consolas, Menlo;
+	--sl-content-width: 48rem;
+	--sl-content-gap-y: 1.25rem;
+	--sl-sidebar-width: 18rem;
+	--sl-sidebar-pad-x: 1.5rem;
+	--sl-text-h1: 2.25rem;
+	--sl-text-h2: 1.5rem;
+	--sl-text-h3: 1.1875rem;
+	--sl-line-height: 1.7;
+
+	/* The bars of the logo mark the current page in the menu */
+	--bars: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11 14"><path d="M1.5 5.5v3M5.5 1.5v11M9.5 5.5v3" stroke="black" stroke-width="2.4" stroke-linecap="round"/></svg>');
+}
+
+:root[data-theme="light"] {
+	--sl-color-white: #18181b;
+	--sl-color-gray-1: #2a2a30;
+	--sl-color-gray-2: #44444c;
+	--sl-color-gray-3: #6b6b75;
+	--sl-color-gray-4: #9a9aa4;
+	--sl-color-gray-5: #d9d9df;
+	--sl-color-gray-6: #f0f0f3;
+	--sl-color-gray-7: #fafafb;
+	--sl-color-black: #ffffff;
+	--sl-color-accent-low: #ece5fd;
+	--sl-color-accent: #6635ea;
+	--sl-color-accent-high: #6635ea;
+	--sl-color-bg-nav: #ffffff;
+	--sl-color-bg-sidebar: #fafafb;
+	--sl-color-bg-inline-code: #f0f0f3;
+
+	--line: rgb(24 24 27 / 11%);
+	--raised: #f0f0f3;
+	--button: #18181b;
+	--button-hover: #2a2a30;
+	--important: #6635ea;
+	--caution: #8a5a00;
+}
+
+@media (width >= 50rem) {
+	:root {
+		--sl-text-h1: 2.75rem;
+	}
+}
+
+@media (width >= 72rem) {
+	:root {
+		--sl-content-pad-x: 3rem;
+	}
+}
