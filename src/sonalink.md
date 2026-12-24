@@ -4,7 +4,7 @@ SonaLink is a standalone server that sends audio to Discord, so the audio never 
 
 Inside, it is still Lavalink: same v4 REST and WebSocket API, same plugin API. The [Lavalink documentation](https://lavalink.dev) applies, mainly:
 
-- [every server setting](https://lavalink.dev/configuration/)
+- [the server settings](https://lavalink.dev/configuration/), plus [two of our own](#settings)
 - [the API](https://lavalink.dev/api/)
 - [clients](https://lavalink.dev/clients) and [plugins](https://lavalink.dev/plugins)
 
@@ -24,6 +24,15 @@ The images are at `ghcr.io/sonarahq/sonalink`, for `amd64` and `arm64`.
 | `1-alpine`, `1-distroless` | the same on a smaller base |
 | `latest` | the latest release |
 | `test` | the latest push to the `dev` branch, to try a fix before its release |
+
+## Settings
+
+The [example configuration](https://github.com/SonaraHQ/SonaLink/blob/master/LavalinkServer/application.yml.example) has every setting with a comment. Two of them, under `lavalink.server`, only exist in SonaLink:
+
+| Setting | Default | Role |
+|---|---|---|
+| `sendSpeakingStop` | `true` | tells Discord when playback stops. Without it, clients can speed up the audio after a pause or a skip. |
+| `websocketSendTimeoutMs` | `10000` | closes the connection of a client that takes longer than this to receive a message. `0` never closes it. |
 
 ## Changes from Lavalink
 
