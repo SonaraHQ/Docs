@@ -23,6 +23,7 @@ Open your pull request against `main`. A merge builds a new image, and the site 
 
 - Link to a page by its address, without an extension: `/sonarasrc/sources`.
 - Check what you write against the project itself: its code, its example configuration, a real response.
+- Give a new page a `description` in its header, one sentence. Google and Discord show it under the title.
 - Leave version numbers in the examples alone. `tools/versions.sh` writes the latest releases into the site every day.
 - Never paste a real token, cookie or key in an example.
 

@@ -1,5 +1,6 @@
 ---
 title: Sources
+description: "The 16 music services of SonaraSrc, which ones need an account, and how to turn each one on."
 ---
 
 Turn a source on with `plugins.sonara.sources.<name>: true`. Its own settings go under `plugins.sonara.<name>`.

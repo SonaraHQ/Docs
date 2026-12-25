@@ -1,5 +1,6 @@
 ---
 title: Sonara-API settings
+description: "The environment variables of Sonara-API, with their default values."
 ---
 
 They go in `.env`, and all of them are optional. [`.env.example`](https://github.com/SonaraHQ/Sonara-API/blob/main/.env.example) has them with comments.

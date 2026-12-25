@@ -1,5 +1,6 @@
 ---
 title: Mirroring
+description: "Choose where SonaraSrc finds the audio of Spotify, Apple Music and the other services that only give details."
 ---
 
 Services such as Spotify and Apple Music give the details of a track, not its audio. SonaraSrc then looks for the same recording on another service: that is a mirror.

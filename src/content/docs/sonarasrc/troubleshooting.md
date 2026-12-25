@@ -1,5 +1,6 @@
 ---
 title: Troubleshooting
+description: "Fix the common SonaraSrc problems: a server that does not start, a missing source, playlists or tracks that do not load or play."
 ---
 
 ## The server does not start: "conflicting bean definition"

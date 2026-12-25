@@ -1,5 +1,6 @@
 ---
 title: Spotify
+description: "Set up Spotify in SonaraSrc: playlists made by Spotify, recommendations and lyrics included."
 ---
 
 Spotify's public Web API no longer gives a music bot everything it needs: playlists made by Spotify (Daily Mix, Discover Weekly, Top 50, radios), recommendations and lyrics are blocked for newer apps. SonaraSrc therefore asks two places.

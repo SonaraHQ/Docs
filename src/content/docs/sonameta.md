@@ -1,5 +1,6 @@
 ---
 title: SonaMeta
+description: "Get the same track on Spotify, Deezer and Apple Music with the SonaMeta API, and use it from SonaraSrc."
 ---
 
 SonaMeta is a hosted API. It takes a Spotify, Deezer or Apple Music link, and returns one track with its links on all three. Tracks are matched by ISRC, the code of a recording.

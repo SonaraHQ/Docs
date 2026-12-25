@@ -10,6 +10,12 @@ export default defineConfig({
 		starlight({
 			title: "SonaraHQ docs",
 			description: "How to set up and use SonaLink, SonaraSrc, SonaLyrics, SonaPlayer, Sonara-API, SonaMeta and SonaPanel.",
+			head: [
+				{ tag: "link", attrs: { rel: "apple-touch-icon", href: "/apple-touch-icon.webp" } },
+				{ tag: "meta", attrs: { property: "og:image", content: "https://docs.sonarahq.dev/social.webp" } },
+				{ tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
+				{ tag: "meta", attrs: { property: "og:image:height", content: "630" } }
+			],
 			customCss: ["tokens", "layout", "content", "home"].map(name => `./src/styles/${name}.css`),
 			social: [{ icon: "github", label: "GitHub", href: "https://github.com/SonaraHQ" }],
 			editLink: { baseUrl: "https://github.com/SonaraHQ/docs/edit/main/" },

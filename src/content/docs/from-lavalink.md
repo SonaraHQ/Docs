@@ -1,5 +1,6 @@
 ---
 title: Move from Lavalink
+description: "Replace a Lavalink server and its LavaSrc, PulseLink or LavaLyrics plugins with SonaLink, without changing your bot."
 ---
 
 Your bot, its Lavalink client and your plugins stay as they are. You replace the server, and the plugins that SonaraHQ has a fork of.

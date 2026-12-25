@@ -1,5 +1,6 @@
 ---
 title: Contribute
+description: "Fix a page of the docs, report a bug or send a pull request to a SonaraHQ project."
 ---
 
 ## These docs

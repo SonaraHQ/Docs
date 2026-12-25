@@ -1,5 +1,6 @@
 ---
 title: SonaPlayer
+description: "Use SonaPlayer, a fork of Lavaplayer with extra fixes, in a JVM bot or a plugin."
 ---
 
 SonaPlayer is the library that loads and decodes the audio inside [SonaLink](/sonalink). It is a fork of [Lavaplayer](https://github.com/lavalink-devs/lavaplayer) with fixes that are still waiting upstream.

@@ -1,5 +1,6 @@
 ---
 title: SonaLyrics API
+description: "The REST routes of SonaLyrics: lyrics of the current track, of any track, and live lyrics line by line."
 ---
 
 The routes are on your SonaLink or Lavalink server, with the same `Authorization` header as the rest of its API. Many clients have methods or a plugin for LavaLyrics, which work here too.

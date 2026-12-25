@@ -1,5 +1,6 @@
 ---
 title: Sonara-API routes
+description: "Every route of Sonara-API, for Spotify playlists, albums, artists, searches, recommendations and lyrics."
 ---
 
 | Route | Answer |

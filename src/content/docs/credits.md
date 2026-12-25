@@ -1,5 +1,6 @@
 ---
 title: Credits
+description: "The open-source projects SonaraHQ builds on: Lavalink, Lavaplayer, Koe, PulseLink, LavaSrc and LavaLyrics."
 ---
 
 SonaraHQ builds on the work of others:

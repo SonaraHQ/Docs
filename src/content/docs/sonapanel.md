@@ -1,5 +1,6 @@
 ---
 title: SonaPanel
+description: "Change the SonaraSrc settings of your nodes while the music plays, with an app for Windows and Linux."
 ---
 
 SonaPanel is an app for Windows and Linux that shows and changes the [SonaraSrc](/sonarasrc/install) settings of your nodes while the music keeps playing. You do not need it: SonaraSrc works the same without it. It speaks eight languages and starts in the one of your system.

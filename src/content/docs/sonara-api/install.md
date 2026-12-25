@@ -1,5 +1,6 @@
 ---
 title: Install Sonara-API
+description: "Host Sonara-API, the server that reads Spotify playlists, recommendations and lyrics for SonaraSrc."
 ---
 
 Sonara-API is a small server that reads Spotify playlists, albums, artists, searches, recommendations and lyrics. [SonaraSrc](/sonarasrc/spotify) uses it for what Spotify's public Web API blocks. It needs no Spotify developer account: it loads Spotify like its web player does, with a token from a headless Chromium.

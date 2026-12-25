@@ -1,5 +1,6 @@
 ---
 title: Lyrics sources
+description: "Choose where SonaraSrc finds the lyrics that SonaLyrics serves to your bot."
 ---
 
 SonaraSrc finds the lyrics, and [SonaLyrics](/sonalyrics/install) serves them to your bot. Install both.

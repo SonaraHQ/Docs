@@ -1,5 +1,6 @@
 ---
 title: Install SonaraSrc
+description: "Add SonaraSrc to SonaLink or Lavalink 4 to find tracks on 16 music services."
 ---
 
 SonaraSrc is a plugin for [SonaLink](/sonalink) and any other Lavalink 4 server. It finds tracks on 16 music services. Some it plays directly, others it plays through a [mirror](/sonarasrc/mirroring) such as a YouTube search.

@@ -1,5 +1,6 @@
 ---
 title: SonaLink
+description: "Install SonaLink, the audio server for Discord music bots that keeps the Lavalink v4 API and its plugins."
 ---
 
 SonaLink is a standalone server that sends audio to Discord, so the audio never passes through your bot. It is a fork of [Lavalink](https://github.com/lavalink-devs/Lavalink), built on [SonaPlayer](/sonaplayer) and [Koe](https://github.com/KyokoBot/koe).

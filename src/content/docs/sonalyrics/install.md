@@ -1,5 +1,6 @@
 ---
 title: Install SonaLyrics
+description: "Add SonaLyrics to SonaLink or Lavalink to serve lyrics to your bot, whole or live line by line."
 ---
 
 SonaLyrics is a plugin that serves lyrics to your bot, whole or live line by line. It is a fork of [LavaLyrics](https://github.com/topi314/LavaLyrics) and replaces it: same plugin name (`lavalyrics-plugin`), same settings, same API.

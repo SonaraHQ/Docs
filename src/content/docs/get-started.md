@@ -1,5 +1,6 @@
 ---
 title: Get started
+description: "Start a SonaLink server with SonaraSrc and SonaLyrics, with Docker or Java 25, and check that it answers a search."
 ---
 
 At the end of this page, you have a SonaLink server with SonaraSrc and SonaLyrics, and it answers a search.
