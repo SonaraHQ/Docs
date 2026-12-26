@@ -74,3 +74,10 @@ jobs:
           tags: |
             ghcr.io/sonarahq/docs:latest
             ghcr.io/sonarahq/docs:${{ github.sha }}
+      # Keeps the image online and the two before it
+      - uses: dataaxiom/ghcr-cleanup-action@ac45a8c04b1eb4b27974ca79a0a74f344c93664b # v1.3.0
+        with:
+          package: docs
+          exclude-tags: latest
+          keep-n-tagged: 2
+          delete-untagged: true
