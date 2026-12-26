@@ -16,6 +16,7 @@ export default defineConfig({
 				{ tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
 				{ tag: "meta", attrs: { property: "og:image:height", content: "630" } }
 			],
+			routeMiddleware: "./src/route-data.ts",
 			customCss: ["tokens", "layout", "content", "home"].map(name => `./src/styles/${name}.css`),
 			social: [{ icon: "github", label: "GitHub", href: "https://github.com/SonaraHQ" }],
 			editLink: { baseUrl: "https://github.com/SonaraHQ/docs/edit/main/" },
