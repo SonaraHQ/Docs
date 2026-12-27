@@ -51,4 +51,11 @@ Every route is a `GET`. `{source}` is `spotify`, `deezer` or `applemusic`.
 
 ## Limits
 
-Without a key, each IP gets 60 requests per minute. Past that, the answer is `429` with a `Retry-After` header. A key raises the limit: the status page says how to get one. Send it as `Authorization: Bearer <key>`, or in `sonameta.key` for SonaraSrc.
+| Request | Limit |
+|---|---|
+| without a key | 60 per minute, for each IP |
+| with a key | 120 per minute, shared by everything that uses it |
+
+To get a key, sign in with Discord on [your page](https://meta.sonarahq.dev/account). You can ask for a higher limit there. Send the key as `Authorization: Bearer <key>`, or set it in `sonameta.key` for SonaraSrc.
+
+`X-RateLimit-Remaining` says how many requests are left, and `X-RateLimit-Reset-After` in how many seconds they come back. Past the limit, the answer is `429` with a `Retry-After` header.
