@@ -3,12 +3,14 @@ title: Move from Lavalink
 description: "Replace a Lavalink server and its LavaSrc, PulseLink or LavaLyrics plugins with SonaLink, without changing your bot."
 ---
 
-Your bot, its Lavalink client and your plugins stay as they are. You replace the server, and the plugins that SonaraHQ has a fork of.
+Your bot, its Lavalink client and your plugins stay as they are, with [one check](#the-server) if you use speed filters. You replace the server, and the plugins that SonaraHQ has a fork of.
 
 ## The server
 
 1. Install Java 25, or use the Docker image `ghcr.io/sonarahq/sonalink:1`.
 2. Replace `Lavalink.jar` with `SonaLink.jar`, next to the same `application.yml`. See [SonaLink](/sonalink).
+
+One thing to check in your client: with a timescale filter, SonaLink reports the right position and Lavalink doesn't. A client that corrects it by itself must stop, or it counts the speed twice.
 
 Two things that Lavalink still had are gone:
 

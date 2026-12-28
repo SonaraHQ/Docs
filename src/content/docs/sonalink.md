@@ -7,7 +7,7 @@ SonaLink is a standalone server that sends audio to Discord, so the audio never 
 
 Inside, it is still Lavalink: same v4 REST and WebSocket API, same plugin API. The [Lavalink documentation](https://lavalink.dev) applies, mainly:
 
-- [the server settings](https://lavalink.dev/configuration/), plus [two of our own](#settings)
+- [the server settings](https://lavalink.dev/configuration/), plus [three of our own](#settings)
 - [the API](https://lavalink.dev/api/)
 - [clients](https://lavalink.dev/clients) and [plugins](https://lavalink.dev/plugins)
 
@@ -30,10 +30,11 @@ The images are at `ghcr.io/sonarahq/sonalink`, for `amd64` and `arm64`.
 
 ## Settings
 
-The [example configuration](https://github.com/SonaraHQ/SonaLink/blob/master/LavalinkServer/application.yml.example) has every setting with a comment. Two of them, under `lavalink.server`, only exist in SonaLink:
+The [example configuration](https://github.com/SonaraHQ/SonaLink/blob/master/LavalinkServer/application.yml.example) has every setting with a comment. Three of them, under `lavalink.server`, only exist in SonaLink:
 
 | Setting | Default | Role |
 |---|---|---|
+| `opusBitrateKbps` | `128` | bitrate of the audio sent to Discord, from 6 to 510. Opus tracks played without filters or volume changes keep their own. |
 | `sendSpeakingStop` | `true` | tells Discord when playback stops. Without it, clients can speed up the audio after a pause or a skip. |
 | `websocketSendTimeoutMs` | `10000` | closes the connection of a client that takes longer than this to receive a message. `0` never closes it. With resuming enabled, the client gets the messages it missed when it comes back. |
 
@@ -43,6 +44,10 @@ SonaLink includes the fixes and features of Lavalink 4.3.0.
 
 - Pauses, skips and gaps between tracks no longer build up delay in Discord clients, which then sped playback up to catch up.
 - Discord gets the speaking stop signal again. `lavalink.server.sendSpeakingStop` controls it, on by default.
+- The position follows the track with a timescale filter, like nightcore or slowmo.
+- A filter change is heard after about half a second, where Lavalink plays the 5 seconds already buffered first.
+- Audio packets lost on the way to Discord are sent again when Discord asks for them. The Prometheus metric `lavalink_voice_packets_resent_total` counts them.
+- The request log hides voice tokens, the tokens of youtube-source and the settings sent to SonaraSrc.
 - It uses [SonaPlayer](/sonaplayer) instead of Lavaplayer. Plugins built against Lavaplayer keep working.
 - It starts when a plugin repository is unreachable, and keeps the installed plugin until the new version is downloaded.
 - The Prometheus metric `lavalink_tracks_played_total` has no label for the guild, because each guild would add a series.
